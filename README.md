@@ -20,3 +20,7 @@ These embeddings were stored in PostgreSQL with PGVector (running on Docker) and
 
 Finally, I used the Groq API (LLaMA model) to generate grounded question-answer pairs with proper source attribution.
 
+# Pipeline Flow
+```
+YouTube → Transcript → Chunking → Embeddings → PGVector → Retrieval → LLM → QA Output
+```
