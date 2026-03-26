@@ -24,5 +24,5 @@ def insert_chunk(cur, conn, chunk, embedding, video_title):
         ))
 
     except Exception as e:
-        conn.rollback()  # 🔥 VERY IMPORTANT
-        print(f"❌ Error inserting chunk: {e}")
+        conn.rollback() 
+        print(f" Error inserting chunk: {e}")
